@@ -1,0 +1,27 @@
+[theme]
+base = "dark"
+primaryColor = "#4589ff"
+backgroundColor = "#161616"
+secondaryBackgroundColor = "#262626"
+textColor = "#f4f4f4"
+font = "IBM Plex Sans"
+baseRadius = "none"
+borderColor = "#484848"
+dataframeBorderColor = "#393939"
+dataframeHeaderBackgroundColor = "#393939"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/IBMPlexSans-Regular.woff2"
+
+[[theme.fontFaces]]
+family = "IBM Plex Mono"
+url = "app/static/fonts/IBMPlexMono-Regular.woff2"
+
+[server]
+address = "127.0.0.1"
+headless = true
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false

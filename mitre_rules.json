@@ -1,0 +1,22 @@
+[
+  {"id":"T1110","name":"Brute Force","tactic":"Credential Access","pattern":"","event":"failed_logins","threshold":5},
+  {"id":"T1078","name":"Valid Accounts","tactic":"Initial Access","pattern":"","event":"success","threshold":1},
+  {"id":"T1059.004","name":"Unix Shell","tactic":"Execution","pattern":"(?:^|[;|]\\s*)(?:sh|bash)\\s|\\.sh(?:\\s|$)"},
+  {"id":"T1082","name":"System Information Discovery","tactic":"Discovery","pattern":"\\buname\\b|/proc/cpuinfo|\\bhostname\\b|\\bdf\\s"},
+  {"id":"T1083","name":"File and Directory Discovery","tactic":"Discovery","pattern":"(?:^|[;|]\\s*)(?:ls|find|pwd)(?:\\s|$)"},
+  {"id":"T1057","name":"Process Discovery","tactic":"Discovery","pattern":"\\bps\\s|\\btop\\b"},
+  {"id":"T1016","name":"System Network Configuration Discovery","tactic":"Discovery","pattern":"\\bip\\s+(?:addr|route)|\\bifconfig\\b|\\biptables\\s+-L"},
+  {"id":"T1049","name":"System Network Connections Discovery","tactic":"Discovery","pattern":"\\bss\\s|\\bnetstat\\b"},
+  {"id":"T1033","name":"System Owner/User Discovery","tactic":"Discovery","pattern":"\\bwhoami\\b|^id(?:\\s|$)|/etc/passwd"},
+  {"id":"T1105","name":"Ingress Tool Transfer","tactic":"Command and Control","pattern":"\\b(?:wget|curl)\\s"},
+  {"id":"T1222.002","name":"Linux and Mac File Permissions Modification","tactic":"Defense Evasion","pattern":"\\bchmod\\s|\\bchown\\s"},
+  {"id":"T1496.001","name":"Compute Hijacking","tactic":"Impact","pattern":"stratum|--pool|\\./miner\\b|xmrig"},
+  {"id":"T1053.003","name":"Cron","tactic":"Persistence","pattern":"\\bcrontab\\b|/etc/cron"},
+  {"id":"T1098.004","name":"SSH Authorized Keys","tactic":"Persistence","pattern":"authorized_keys"},
+  {"id":"T1546.004","name":"Unix Shell Configuration Modification","tactic":"Persistence","pattern":">>?.*(?:\\.bashrc|\\.profile)"},
+  {"id":"T1543.002","name":"Systemd Service","tactic":"Persistence","pattern":"systemctl\\s+enable|/etc/systemd/system"},
+  {"id":"T1136.001","name":"Local Account","tactic":"Persistence","pattern":"\\buseradd\\s|\\badduser\\s"},
+  {"id":"T1497.001","name":"System Checks","tactic":"Defense Evasion","pattern":"systemd-detect-virt|/sys/class/dmi|\\bdmesg\\b"},
+  {"id":"T1497.003","name":"Time Based Evasion","tactic":"Defense Evasion","pattern":"/proc/uptime"},
+  {"id":"T1489","name":"Service Stop","tactic":"Impact","pattern":"\\bpkill\\s|systemctl\\s+stop"}
+]
